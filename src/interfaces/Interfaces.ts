@@ -15,10 +15,11 @@ export interface ICocktails {
 export interface IModalProps {
     drink: IDrinkProps,
     setModal: Dispatch<SetStateAction<boolean>>,
-   
+   loadingRecipe: boolean,
     recipe: (string | undefined)[],
     modal: boolean,
     measurements: (string | undefined)[],
+    setLoadingRecipe: Dispatch<SetStateAction<boolean>>,
   }
   
   
@@ -26,7 +27,8 @@ export interface IAPIData {
     data: ICocktails[],
     modal: boolean,
   setModal: Dispatch<SetStateAction<boolean>>,
-  setDrink: Dispatch<SetStateAction<ICocktails>>;
+  setDrink: Dispatch<SetStateAction<ICocktails>>,
+  setLoadingRecipe: Dispatch<SetStateAction<boolean>>,
   };
   
 

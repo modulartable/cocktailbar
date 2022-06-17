@@ -1,5 +1,5 @@
-import React, { SetStateAction, Dispatch } from "react";
-import { SearchProps, IEventProps } from "../interfaces/Interfaces";
+import React from "react";
+import { SearchProps } from "../interfaces/Interfaces";
 
 
 const SearchBox = ({ search, setSearch, error, handleKeyDown }: SearchProps) => {
